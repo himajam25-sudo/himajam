@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+*.env
+
+# Python virtual environments & bytecode
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary test scripts
+scratch/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

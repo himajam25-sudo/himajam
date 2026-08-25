@@ -1,0 +1,35 @@
+[
+  {
+    "id": "admin@skillsync.com",
+    "name": "Admin",
+    "email": "admin@skillsync.com",
+    "passwordHash": "$2a$10$YOvVHmGy5J8JqPqPqPqPqPqPqPqPqPqPqPqPqPqPqPqPqPqPqPqPq",
+    "type": "admin",
+    "permissions": [
+      "all"
+    ],
+    "createdAt": "2026-06-22T10:49:09.761Z"
+  },
+  {
+    "id": "himajam",
+    "name": "himajam",
+    "email": "himajam@gmail.com",
+    "passwordHash": "$2a$10$9uX6RwZquLe36sYVzerxP.6caSrn5L4QAun7DMMLooF/h6z.7Urn.",
+    "type": "admin",
+    "permissions": [
+      "all"
+    ],
+    "createdAt": "2026-06-22T10:49:09.761Z"
+  },
+  {
+    "id": "testadmin@skillsync.com",
+    "name": "Test Admin",
+    "email": "testadmin@skillsync.com",
+    "passwordHash": "$2a$10$747czTMSs18oMhmbdQ4Q5eszu0fRx/hd0SOQCdug5n4nK4zVqoIQ.",
+    "type": "admin",
+    "permissions": [
+      "all"
+    ],
+    "createdAt": "2026-06-22T10:59:51.667Z"
+  }
+]

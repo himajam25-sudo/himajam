@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Software Developer",
+    "category": "IT",
+    "skills": ["Python", "Git", "Algorithms", "Data Structures", "OOP", "SQL"],
+    "courses": ["Python Programming", "Data Structures", "Web Development"],
+    "roadmap": ["Learn programming fundamentals", "Build small applications", "Contribute to open source"],
+    "description": "A Software Developer writes code, builds applications, and solves problems using modern development tools."
+  },
+  {
+    "title": "Data Scientist",
+    "category": "IT",
+    "skills": ["Python", "Machine Learning", "Statistics", "SQL", "Data Visualization", "Pandas"],
+    "courses": ["Applied Machine Learning", "Statistics for Data Science", "Data Visualization"],
+    "roadmap": ["Master Python and statistics", "Practice with datasets", "Build real analytics projects"],
+    "description": "A Data Scientist analyzes data, trains models, and helps companies make data-driven decisions."
+  },
+  {
+    "title": "AI Engineer",
+    "category": "IT",
+    "skills": ["Python", "TensorFlow", "Deep Learning", "NLP", "Machine Learning", "PyTorch"],
+    "courses": ["Deep Learning Specialization", "Natural Language Processing", "AI Engineering"],
+    "roadmap": ["Learn neural networks", "Build deep learning projects", "Apply AI models to real problems"],
+    "description": "An AI Engineer designs, builds, and deploys intelligent models for natural language, vision, and predictive systems."
+  },
+  {
+    "title": "Web Developer",
+    "category": "IT",
+    "skills": ["HTML", "CSS", "JavaScript", "React", "APIs", "Git"],
+    "courses": ["Frontend Web Development", "React Basics", "API Integration"],
+    "roadmap": ["Learn HTML/CSS", "Build interactive websites", "Deploy web applications"],
+    "description": "A Web Developer builds websites and front-end applications using modern web technologies."
+  },
+  {
+    "title": "DevOps Engineer",
+    "category": "IT",
+    "skills": ["Linux", "Docker", "Kubernetes", "CI/CD", "AWS", "Scripting"],
+    "courses": ["Cloud DevOps", "Docker and Kubernetes", "CI/CD Pipelines"],
+    "roadmap": ["Learn Linux and containers", "Build deployment pipelines", "Practice cloud automation"],
+    "description": "A DevOps Engineer automates deployments, manages infrastructure, and improves delivery workflows."
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "category": "IT",
+    "skills": ["Networking", "Security", "Python", "Risk Assessment", "Incident Response"],
+    "courses": ["Cybersecurity Fundamentals", "Network Security", "Incident Response"],
+    "roadmap": ["Study security principles", "Practice threat hunting", "Earn security certifications"],
+    "description": "A Cybersecurity Analyst protects systems from threats and investigates security incidents."
+  },
+  {
+    "title": "Product Manager",
+    "category": "Business",
+    "skills": ["Product Strategy", "Communication", "Roadmapping", "Stakeholder Management", "User Research"],
+    "courses": ["Product Management", "Stakeholder Communication", "User Research"],
+    "roadmap": ["Learn product fundamentals", "Work with cross-functional teams", "Define product vision"],
+    "description": "A Product Manager defines strategy, builds roadmaps, and coordinates product delivery."
+  },
+  {
+    "title": "UX Designer",
+    "category": "Design",
+    "skills": ["Design Thinking", "Figma", "User Research", "Prototyping", "Interaction Design"],
+    "courses": ["UX Design", "User Research", "Prototyping"],
+    "roadmap": ["Study interface design", "Build design systems", "Test with real users"],
+    "description": "A UX Designer creates user-centered experiences and prototypes for web and mobile products."
+  }
+]

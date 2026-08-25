@@ -1,0 +1,8 @@
+flask
+flask-cors
+scikit-learn>=1.5.2
+pandas
+numpy
+streamlit
+openai
+pillow

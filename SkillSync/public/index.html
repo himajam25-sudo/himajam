@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1D1F42" />
+  <title>SkillSync | AI-Powered Career Guidance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg" data-page="home">
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="brand-mark">SS</span>
+        <h2>SkillSync</h2>
+      </div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="nav-auth">
+        <button class="nav-btn ghost-nav" onclick="window.location='user-login.html'">Login</button>
+        <button class="nav-btn primary-nav" onclick="window.location='user-register.html'">Get Started</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <span class="gradient-text">Discover Your Perfect</span>
+          <span class="gradient-text-2">Career Path</span>
+        </h1>
+        <p class="hero-subtitle">
+          AI-powered skill analysis meets personalized career roadmaps. 
+          <span class="highlight">Transform your skills into opportunities.</span>
+        </p>
+        <div class="hero-cta">
+          <button class="primary-btn cta-btn" onclick="window.location='user-register.html'">
+            <span>Start Your Journey</span>
+            <span class="btn-arrow">→</span>
+          </button>
+          <button class="secondary-btn cta-btn" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">Learn More</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">300+</span>
+            <span class="stat-label">Career Paths</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Students Guided</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">Match Accuracy</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card card-1">
+          <div class="card-icon">🎯</div>
+          <p>Skill Matching</p>
+        </div>
+        <div class="floating-card card-2">
+          <div class="card-icon">📊</div>
+          <p>Analytics</p>
+        </div>
+        <div class="floating-card card-3">
+          <div class="card-icon">🚀</div>
+          <p>Roadmaps</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section" id="features">
+    <div class="section-header">
+      <h2>Why Choose SkillSync?</h2>
+      <p>Everything you need for career success</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <h3>AI-Powered Analysis</h3>
+        <p>Advanced ML algorithms analyze your skills and match you with ideal job roles instantly.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🗺️</div>
+        <h3>Visual Roadmaps</h3>
+        <p>Get beautiful, interactive career roadmaps generated specifically for your goals.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📈</div>
+        <h3>Gap Analysis</h3>
+        <p>Identify missing skills and get targeted learning recommendations.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💡</div>
+        <h3>Smart Insights</h3>
+        <p>Personalized career suggestions based on industry trends and your profile.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Progress Tracking</h3>
+        <p>Monitor your skill growth and readiness with detailed analytics.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎓</div>
+        <h3>Learning Resources</h3>
+        <p>Curated courses and resources to enhance your learning journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-header">
+      <h2>How It Works</h2>
+      <p>Simple steps to your dream career</p>
+    </div>
+    <div class="steps-container">
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <h3>Add Your Skills</h3>
+        <p>Enter your current technical and soft skills</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <h3>AI Analysis</h3>
+        <p>Our AI matches your skills with 300+ job roles</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <h3>Get Recommendations</h3>
+        <p>Receive personalized job matches with match scores</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <h3>Learn Your Roadmap</h3>
+        <p>Follow AI-generated career progression paths</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <h2>About SkillSync</h2>
+      <p>
+        SkillSync is an intelligent career guidance platform built by students, for students. 
+        We combine artificial intelligence, machine learning, and industry data to help you make informed career decisions.
+      </p>
+      <p>
+        Whether you're exploring new paths or optimizing your current trajectory, SkillSync provides the insights and roadmaps you need to succeed.
+      </p>
+    </div>
+  </section>
+
+  <!-- Auth Section -->
+  <section class="auth-section">
+    <div class="auth-container">
+      <div class="auth-panel glass-card">
+        <div class="brand-row">
+          <span class="brand-mark">SS</span>
+          <div>
+            <h1>SkillSync</h1>
+            <p>Start your career transformation today</p>
+          </div>
+        </div>
+
+        <div class="tab-row">
+          <button class="tab-btn active" data-tab="login">Login</button>
+          <button class="tab-btn" data-tab="register">Register</button>
+        </div>
+
+        <form id="loginForm" class="auth-form active">
+          <label>Email</label>
+          <input id="loginEmail" type="email" placeholder="Enter your email" />
+          <label>Password</label>
+          <input id="loginPassword" type="password" placeholder="Password" />
+          <button type="submit" class="primary-btn">Login</button>
+        </form>
+
+        <form id="registerForm" class="auth-form">
+          <label>Email</label>
+          <input id="registerEmail" type="email" placeholder="Enter your email" />
+          <label>Password</label>
+          <input id="registerPassword" type="password" placeholder="Create a password" />
+          <label>Confirm Password</label>
+          <input id="registerConfirm" type="password" placeholder="Confirm password" />
+          <button type="submit" class="primary-btn">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+          <p>Join thousands of students discovering their ideal career paths.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 SkillSync. AI-powered career guidance for students.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

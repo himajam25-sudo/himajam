@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSync | Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg" data-page="dashboard">
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <span class="brand-mark small">SS</span>
+      <h2>SkillSync</h2>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#overview" class="nav-item active" data-section="overview">
+        <span class="nav-icon">📊</span>
+        <span>Overview</span>
+      </a>
+      <a href="#my-skills" class="nav-item" data-section="my-skills">
+        <span class="nav-icon">🎯</span>
+        <span>My Skills</span>
+      </a>
+      <a href="#job-matches" class="nav-item" data-section="job-matches">
+        <span class="nav-icon">💼</span>
+        <span>Job Matches</span>
+      </a>
+      <a href="#analytics" class="nav-item" data-section="analytics">
+        <span class="nav-icon">📈</span>
+        <span>Analytics</span>
+      </a>
+      <a href="#roadmap" class="nav-item" data-section="roadmap">
+        <span class="nav-icon">🗺️</span>
+        <span>Roadmap</span>
+      </a>
+      <a href="#profile" class="nav-item" data-section="profile">
+        <span class="nav-icon">👤</span>
+        <span>Profile</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <button class="ghost-btn" onclick="logout()" style="width: 100%;">Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="dashboard-main">
+    <!-- Header -->
+    <header class="dash-header glass-card">
+      <div class="header-content">
+        <h1>Welcome back, <span id="userEmail" class="gradient-text">Learner</span>!</h1>
+        <p>Your personalized career guidance dashboard</p>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="toggleTheme()">🌙</button>
+        <button class="icon-btn" onclick="showNotifications()">🔔</button>
+      </div>
+    </header>
+
+    <!-- Overview Section -->
+    <section id="overview" class="dashboard-section active">
+      <div class="section-grid">
+        <div class="metric-card glass-card animate-fade">
+          <div class="metric-icon">🎯</div>
+          <div class="metric-info">
+            <span class="metric-value" id="skillCount" style="color: #000; font-weight: 900;">0</span>
+            <span class="metric-label" style="color: #000; font-weight: 700;">Skills Added</span>
+          </div>
+        </div>
+        <div class="metric-card glass-card animate-fade">
+          <div class="metric-icon">💼</div>
+          <div class="metric-info">
+            <span class="metric-value" id="jobCount" style="color: #000; font-weight: 900;">0</span>
+            <span class="metric-label" style="color: #000; font-weight: 700;">Job Matches</span>
+          </div>
+        </div>
+        <div class="metric-card glass-card animate-fade">
+          <div class="metric-icon">📊</div>
+          <div class="metric-info">
+            <span class="metric-value" id="avgMatch" style="color: #000; font-weight: 900;">0%</span>
+            <span class="metric-label" style="color: #000; font-weight: 700;">Avg Match Score</span>
+          </div>
+        </div>
+        <div class="metric-card glass-card animate-fade">
+          <div class="metric-icon">🚀</div>
+          <div class="metric-info">
+            <span class="metric-value" id="readiness" style="color: #000; font-weight: 900;">0%</span>
+            <span class="metric-label" style="color: #000; font-weight: 700;">Job Readiness</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="glass-card">
+          <h3 style="color: #000; font-weight: 900;">Quick Start</h3>
+          <p class="section-subtitle">Add your skills to get personalized recommendations</p>
+          <div class="quick-action">
+            <input id="quickSkill" placeholder="e.g., Python, Leadership, SQL" />
+            <button class="primary-btn" onclick="quickAddSkill()">Add</button>
+          </div>
+          <div id="quickSkillsList" class="skills-list"></div>
+        </div>
+        
+        <div class="glass-card">
+          <h3 style="color: #000; font-weight: 900;">Career Insights</h3>
+          <p class="section-subtitle">AI-powered recommendations for your profile</p>
+          <div id="insightsBox" class="insights-container">
+            <p class="placeholder-text">Add skills to unlock insights</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section id="my-skills" class="dashboard-section">
+      <div class="glass-card">
+        <div class="section-header">
+          <h3 style="color: #000; font-weight: 900;">Manage Your Skills</h3>
+          <p>Add or remove technical and soft skills</p>
+        </div>
+
+        <div class="skill-input-group">
+          <input id="skillInput" placeholder="Add a skill (e.g., Python, Project Management, Communication)" />
+          <button class="primary-btn" onclick="addSkill()">Add Skill</button>
+        </div>
+
+        <div class="skills-categories">
+          <div class="category">
+            <h4 style="color: #000; font-weight: 900;">Technical Skills</h4>
+            <div id="technicalSkills" class="skills-list"></div>
+          </div>
+          <div class="category">
+            <h4 style="color: #000; font-weight: 900;">Soft Skills</h4>
+            <div id="softSkills" class="skills-list"></div>
+          </div>
+        </div>
+
+        <button class="primary-btn" onclick="analyzeSkills()" style="margin-top: 20px; width: 100%;">
+          <span class="loader" id="analysisLoader" style="display: none;"></span>
+          Analyze My Skills
+        </button>
+      </div>
+    </section>
+
+    <!-- Job Matches Section -->
+    <section id="job-matches" class="dashboard-section">
+      <div class="glass-card">
+        <div class="section-header">
+          <h3 style="color: #000; font-weight: 900;">Job Matches</h3>
+          <p>AI-recommended roles based on your skills</p>
+        </div>
+
+        <div class="search-group">
+          <input id="searchInput" placeholder="Search for a specific job role..." />
+          <button class="secondary-btn" onclick="searchJob()">Search</button>
+          <button class="secondary-btn" onclick="recommendJobs()" style="background: rgba(124, 92, 255, 0.3);">
+            Get Recommendations
+          </button>
+        </div>
+
+        <div id="results" class="job-results-grid"></div>
+      </div>
+    </section>
+
+    <!-- Analytics Section -->
+    <section id="analytics" class="dashboard-section">
+      <div class="analytics-grid">
+        <div class="glass-card">
+          <h4 style="color: #000; font-weight: 900;">Skill Distribution</h4>
+          <canvas id="skillChart"></canvas>
+        </div>
+        <div class="glass-card">
+          <h4 style="color: #000; font-weight: 900;">Job Match Distribution</h4>
+          <canvas id="matchChart"></canvas>
+        </div>
+        <div class="glass-card">
+          <h4 style="color: #000; font-weight: 900;">Career Readiness</h4>
+          <div class="readiness-meter">
+            <div class="meter-fill" id="readinessMeter"></div>
+            <span id="readinessText" style="color: #000; font-weight: 900;">0%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="dashboard-section">
+      <div class="glass-card">
+        <div class="section-header">
+          <h3 style="color: #000; font-weight: 900;">Your Career Roadmap</h3>
+          <p>AI-generated path to your selected role</p>
+        </div>
+
+        <div class="roadmap-selector">
+          <input id="roadmapJobSearch" placeholder="Select a job role to generate roadmap..." />
+          <button class="primary-btn" onclick="generateRoadmap()">
+            <span class="loader" id="roadmapLoader" style="display: none;"></span>
+            Generate AI Roadmap
+          </button>
+        </div>
+
+        <div id="roadmapContainer" class="mermaid-container" style="display: none;">
+          <!-- Mermaid diagram will be rendered here -->
+        </div>
+
+        <div id="roadmapDetails" class="roadmap-details" style="display: none;">
+          <h4 style="color: #000; font-weight: 900;">Learning Path Details</h4>
+          <div id="roadmapSteps" class="roadmap-steps"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="dashboard-section">
+      <div class="glass-card">
+        <div class="section-header">
+          <h3 style="color: #000; font-weight: 900;">My Profile</h3>
+          <p>View and update your profile details</p>
+        </div>
+
+        <form id="profileForm" onsubmit="handleProfileUpdate(event)" class="profile-form">
+          <div class="form-group">
+            <label for="profileName">Full Name</label>
+            <input type="text" id="profileName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="profileEmail">Email Address (Cannot be changed)</label>
+            <input type="email" id="profileEmail" disabled />
+          </div>
+
+          <div class="form-group">
+            <label for="profilePassword">New Password (Leave blank to keep current)</label>
+            <input type="password" id="profilePassword" placeholder="Minimum 6 characters" minlength="6" />
+          </div>
+
+          <button type="submit" class="primary-btn" style="width: 100%; margin-top: 15px;">Save Changes</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Job Detail Modal -->
+    <section id="job-detail" class="modal-backdrop" style="display: none;">
+      <div class="modal-card glass-card">
+        <button class="modal-close" onclick="closeJobDetail()">×</button>
+        
+        <div class="job-header">
+          <h2 id="detailTitle" style="color: #000; font-weight: 900;"></h2>
+          <span id="detailScore" class="pill"></span>
+        </div>
+        
+        <p id="detailDescription" class="job-description"></p>
+
+        <div class="detail-grid">
+          <div class="detail-section">
+            <h4 style="color: #000; font-weight: 900;">Required Skills</h4>
+            <div id="requiredSkills" class="tag-list"></div>
+          </div>
+          <div class="detail-section">
+            <h4 style="color: #000; font-weight: 900;">Skill Gap</h4>
+            <div id="missingSkills" class="tag-list"></div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h4 style="color: #000; font-weight: 900;">Recommended Courses</h4>
+          <ul id="courseList" class="course-list"></ul>
+        </div>
+
+        <button class="primary-btn" onclick="generateJobRoadmap()" style="width: 100%; margin-top: 20px;">
+          Generate Personalized Roadmap
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Loading Modal -->
+  <div id="loadingModal" class="loading-modal" style="display: none;">
+    <div class="loading-spinner">
+      <div class="spinner"></div>
+      <p id="loadingText">AI is analyzing your career path...</p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script>mermaid.initialize({ startOnLoad: true, theme: 'dark', flowchart: { useMaxWidth: true, htmlLabels: true } });</script>
+  <script src="script.js"></script>
+</body>
+</html>

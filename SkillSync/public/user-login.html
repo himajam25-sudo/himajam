@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Login - SkillSync</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-container">
+    <section class="auth-split glass-card">
+      <div class="auth-side user">
+        <span class="brand-mark">SS</span>
+        <h1>Welcome Back!</h1>
+        <p>Log in to your SkillSync account to discover your perfect career path.</p>
+      </div>
+      <div class="auth-form-wrap">
+        <div class="brand-row">
+          <span class="brand-mark small">SS</span>
+          <div>
+            <h2>User Login</h2>
+            <p class="auth-note">Access your personalized career guidance dashboard.</p>
+          </div>
+        </div>
+
+        <div id="notification" class="notification"></div>
+
+        <form onsubmit="handleUserLogin(event)">
+          <div class="form-group">
+            <label for="userEmail">Email Address</label>
+            <input type="email" id="userEmail" name="email" placeholder="your@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="userPassword">Password</label>
+            <input type="password" id="userPassword" name="password" placeholder="Enter your password" required />
+          </div>
+
+          <button type="submit" class="primary-btn login-btn" id="submitBtn">Login to Dashboard</button>
+        </form>
+
+        <div class="auth-link">
+          Don't have an account? <a href="user-register.html">Create one here</a>
+        </div>
+
+        <div class="auth-link">
+          <a href="index.html">Back to Home</a> | <a href="admin-login.html">Admin Login</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // ✅ Check if already logged in
+    window.addEventListener('DOMContentLoaded', () => {
+      const userToken = localStorage.getItem('skillsyncUser');
+      if (userToken) {
+        try {
+          const user = JSON.parse(userToken);
+          if (user.type === 'user') {
+            window.location = 'dashboard.html';
+          } else if (user.type === 'admin') {
+            window.location = 'admin-dashboard.html';
+          }
+        } catch (e) {
+          // Invalid token, continue with login
+        }
+      }
+    });
+
+    function showNotification(message, type = 'info') {
+      const notification = document.getElementById('notification');
+      notification.textContent = message;
+      notification.className = `notification show ${type}`;
+      
+      setTimeout(() => {
+        notification.classList.remove('show');
+      }, 5000);
+    }
+
+    /**
+     * ✅ UNIFIED LOGIN HANDLER
+     * Works for both Users and Admins!
+     * Backend will redirect based on user.type
+     */
+    async function handleUserLogin(event) {
+      event.preventDefault();
+      
+      const email = document.getElementById('userEmail').value.trim();
+      const password = document.getElementById('userPassword').value.trim();
+      const submitBtn = document.getElementById('submitBtn');
+
+      if (!email || !password) {
+        showNotification('Please fill in all fields', 'error');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="loader"></span> Logging in...';
+
+      try {
+        // ✅ Use unified /auth/login endpoint
+        const response = await fetch('/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password, role: 'user' })
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+          showNotification(result.error || 'Login failed', 'error');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = 'Login to Dashboard';
+          return;
+        }
+
+        // ✅ Verify response contains type
+        if (!result.user || !result.user.type) {
+          showNotification('Invalid authentication response', 'error');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = 'Login to Dashboard';
+          return;
+        }
+
+        showNotification('Login successful! Redirecting...', 'success');
+        
+        // ✅ Store user data with type
+        localStorage.setItem('skillsyncUser', JSON.stringify({
+          id: result.user.id,
+          email: result.user.email,
+          name: result.user.name,
+          type: result.user.type, // CRITICAL: Store type
+          token: result.token
+        }));
+
+        // ✅ Redirect based on user type
+        const redirectUrl = result.user.type === 'admin' 
+          ? 'admin-dashboard.html' 
+          : 'dashboard.html';
+
+        setTimeout(() => {
+          window.location = redirectUrl;
+        }, 1500);
+      } catch (error) {
+        showNotification('Login error: ' + error.message, 'error');
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Login to Dashboard';
+      }
+    }
+  </script>
+</body>
+</html>

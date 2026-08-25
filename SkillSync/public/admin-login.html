@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login - SkillSync</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-container">
+    <section class="auth-split glass-card">
+      <div class="auth-side admin">
+        <span class="brand-mark">SS</span>
+        <h1>Admin Portal</h1>
+        <p>Manage users, settings, and platform operations securely.</p>
+      </div>
+      <div class="auth-form-wrap">
+        <div class="brand-row">
+          <span class="brand-mark small">SS</span>
+          <div>
+            <h2>Admin Login</h2>
+            <p class="auth-note">Enter your credentials to access the admin dashboard.</p>
+          </div>
+        </div>
+
+        <div id="notification" class="notification"></div>
+
+        <form onsubmit="handleAdminLogin(event)">
+          <div class="form-group">
+            <label for="adminEmail">Email Address</label>
+            <input type="email" id="adminEmail" name="email" placeholder="admin@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" name="password" placeholder="Enter your password" required />
+          </div>
+
+          <button type="submit" class="primary-btn login-btn" id="submitBtn">Login to Admin Panel</button>
+        </form>
+
+        <div class="auth-link">
+          <a href="index.html">Back to Home</a> | <a href="user-login.html">User Login</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // ✅ Check if already logged in
+    window.addEventListener('DOMContentLoaded', () => {
+      const adminToken = localStorage.getItem('skillsyncAdmin');
+      if (adminToken) {
+        try {
+          const admin = JSON.parse(adminToken);
+          if (admin.type === 'admin') {
+            window.location = 'admin-dashboard.html';
+          }
+        } catch (e) {
+          // Invalid token, continue with login
+        }
+      }
+    });
+
+    function showNotification(message, type = 'info') {
+      const notification = document.getElementById('notification');
+      notification.textContent = message;
+      notification.className = `notification show ${type}`;
+      
+      setTimeout(() => {
+        notification.classList.remove('show');
+      }, 5000);
+    }
+
+    /**
+     * ✅ ADMIN LOGIN HANDLER
+     * Now uses unified /auth/login endpoint!
+     * Stores in skillsyncAdmin for admin-specific logic
+     */
+    async function handleAdminLogin(event) {
+      event.preventDefault();
+      
+      const email = document.getElementById('adminEmail').value.trim();
+      const password = document.getElementById('adminPassword').value.trim();
+      const submitBtn = document.getElementById('submitBtn');
+
+      if (!email || !password) {
+        showNotification('Please fill in all fields', 'error');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="loader"></span> Logging in...';
+
+      try {
+          // ✅ Use unified /auth/login endpoint and request admin role explicitly
+          const response = await fetch('/auth/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email, password, role: 'admin' })
+          });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+          showNotification(result.error || 'Login failed', 'error');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = 'Login to Admin Panel';
+          return;
+        }
+
+        // ✅ Check if user is actually an admin
+        if (result.user.type !== 'admin') {
+          showNotification('This account does not have admin privileges', 'error');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = 'Login to Admin Panel';
+          return;
+        }
+
+        showNotification('Admin login successful! Redirecting...', 'success');
+        
+        // ✅ Store admin data in separate storage for clarity
+        localStorage.setItem('skillsyncAdmin', JSON.stringify({
+          id: result.user.id,
+          email: result.user.email,
+          name: result.user.name,
+          type: 'admin',
+          token: result.token
+        }));
+
+        // ✅ Also store in general skillsyncUser for middleware compatibility
+        localStorage.setItem('skillsyncUser', JSON.stringify({
+          id: result.user.id,
+          email: result.user.email,
+          name: result.user.name,
+          type: 'admin',
+          token: result.token
+        }));
+
+        setTimeout(() => {
+          window.location = 'admin-dashboard.html';
+        }, 1500);
+      } catch (error) {
+        showNotification('Login error: ' + error.message, 'error');
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Login to Admin Panel';
+      }
+    }
+  </script>
+</body>
+</html>

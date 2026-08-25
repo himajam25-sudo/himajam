@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Registration - SkillSync</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-container">
+    <section class="auth-split glass-card">
+      <div class="auth-side user">
+        <span class="brand-mark">SS</span>
+        <h1>Start Your Journey</h1>
+        <p>Join thousands of learners discovering their perfect career path. Get personalized job recommendations and skill development guidance.</p>
+      </div>
+      <div class="auth-form-wrap">
+        <div class="brand-row">
+          <span class="brand-mark small">SS</span>
+          <div>
+            <h2>Create Account</h2>
+            <p class="auth-note">Register to explore career paths and skill-matching tools.</p>
+          </div>
+        </div>
+
+        <div id="notification" class="notification"></div>
+
+        <form onsubmit="handleUserRegister(event)">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="name" placeholder="John Doe" />
+          </div>
+
+          <div class="form-group">
+            <label for="registerEmail">Email Address</label>
+            <input type="email" id="registerEmail" name="email" placeholder="your@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" name="password" placeholder="Enter a strong password" required />
+            <div class="password-requirements">
+              <div class="requirement" id="req-length">
+                <span class="requirement-check">✓</span>
+                At least 6 characters
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="registerConfirm">Confirm Password</label>
+            <input type="password" id="registerConfirm" name="confirm" placeholder="Confirm your password" required />
+          </div>
+
+          <button type="submit" class="primary-btn" id="submitBtn">Create Account</button>
+        </form>
+
+        <div class="auth-link">
+          Already have an account? <a href="user-login.html">Login here</a>
+        </div>
+
+        <div class="auth-link">
+          <a href="index.html">Back to Home</a> | <a href="admin-login.html">Admin Login</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const passwordInput = document.getElementById('registerPassword');
+    const lengthReq = document.getElementById('req-length');
+
+    passwordInput.addEventListener('input', function() {
+      if (this.value.length >= 6) {
+        lengthReq.classList.add('met');
+      } else {
+        lengthReq.classList.remove('met');
+      }
+    });
+
+    function showNotification(message, type = 'info') {
+      const notification = document.getElementById('notification');
+      notification.textContent = message;
+      notification.className = `notification show ${type}`;
+      
+      setTimeout(() => {
+        notification.classList.remove('show');
+      }, 5000);
+    }
+
+    async function handleUserRegister(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('registerEmail').value.trim();
+      const password = document.getElementById('registerPassword').value.trim();
+      const confirm = document.getElementById('registerConfirm').value.trim();
+      const submitBtn = document.getElementById('submitBtn');
+
+      if (!email || !password || !confirm) {
+        showNotification('Please fill in all fields', 'error');
+        return;
+      }
+
+      if (password !== confirm) {
+        showNotification('Passwords do not match', 'error');
+        return;
+      }
+
+      if (password.length < 6) {
+        showNotification('Password must be at least 6 characters', 'error');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="loader"></span> Creating account...';
+
+      try {
+        const response = await fetch('/auth/register', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password, name })
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+          showNotification(result.error || 'Registration failed', 'error');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = 'Create Account';
+          return;
+        }
+
+        showNotification('Account created successfully! Redirecting...', 'success');
+        localStorage.setItem('skillsyncUser', JSON.stringify({
+          email: result.user.email,
+          name: result.user.name,
+          type: 'user',
+          token: result.token
+        }));
+
+        setTimeout(() => {
+          window.location = 'dashboard.html';
+        }, 1500);
+      } catch (error) {
+        showNotification('Registration error: ' + error.message, 'error');
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Create Account';
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1352 @@
+[
+  {
+    "id": 1,
+    "title": "Associate Data Scientist",
+    "category": "IT",
+    "description": "A Associate Data Scientist focused on data science using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Data Visualization",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Data Science Bootcamp",
+      "Applied Machine Learning",
+      "SQL for Data Analysis"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of data science and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to data science.",
+      "Advanced: Master workflows and certifications that make you stand out as a Data Scientist.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior data science solutions."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Junior Data Scientist",
+    "category": "IT",
+    "description": "A Junior Data Scientist focused on data science using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Data Visualization",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Data Science Bootcamp",
+      "Applied Machine Learning",
+      "SQL for Data Analysis"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of data science and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to data science.",
+      "Advanced: Master workflows and certifications that make you stand out as a Data Scientist.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior data science solutions."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Mid Data Scientist",
+    "category": "IT",
+    "description": "A Mid Data Scientist focused on data science using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Data Visualization",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Data Science Bootcamp",
+      "Applied Machine Learning",
+      "SQL for Data Analysis"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of data science and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to data science.",
+      "Advanced: Master workflows and certifications that make you stand out as a Data Scientist.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior data science solutions."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Senior Data Scientist",
+    "category": "IT",
+    "description": "A Senior Data Scientist focused on data science using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Data Visualization",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Data Science Bootcamp",
+      "Applied Machine Learning",
+      "SQL for Data Analysis"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of data science and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to data science.",
+      "Advanced: Master workflows and certifications that make you stand out as a Data Scientist.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior data science solutions."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Lead Data Scientist",
+    "category": "IT",
+    "description": "A Lead Data Scientist focused on data science using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Data Visualization",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Data Science Bootcamp",
+      "Applied Machine Learning",
+      "SQL for Data Analysis"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of data science and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to data science.",
+      "Advanced: Master workflows and certifications that make you stand out as a Data Scientist.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior data science solutions."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Associate Web Developer",
+    "category": "IT",
+    "description": "A Associate Web Developer focused on web development using strong technical and collaboration skills.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Modern Web Development",
+      "React Essentials",
+      "CSS Animations"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of web development and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to web development.",
+      "Advanced: Master workflows and certifications that make you stand out as a Web Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior web development solutions."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Junior Web Developer",
+    "category": "IT",
+    "description": "A Junior Web Developer focused on web development using strong technical and collaboration skills.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Modern Web Development",
+      "React Essentials",
+      "CSS Animations"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of web development and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to web development.",
+      "Advanced: Master workflows and certifications that make you stand out as a Web Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior web development solutions."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Mid Web Developer",
+    "category": "IT",
+    "description": "A Mid Web Developer focused on web development using strong technical and collaboration skills.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Modern Web Development",
+      "React Essentials",
+      "CSS Animations"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of web development and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to web development.",
+      "Advanced: Master workflows and certifications that make you stand out as a Web Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior web development solutions."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Senior Web Developer",
+    "category": "IT",
+    "description": "A Senior Web Developer focused on web development using strong technical and collaboration skills.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Modern Web Development",
+      "React Essentials",
+      "CSS Animations"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of web development and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to web development.",
+      "Advanced: Master workflows and certifications that make you stand out as a Web Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior web development solutions."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Lead Web Developer",
+    "category": "IT",
+    "description": "A Lead Web Developer focused on web development using strong technical and collaboration skills.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Modern Web Development",
+      "React Essentials",
+      "CSS Animations"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of web development and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to web development.",
+      "Advanced: Master workflows and certifications that make you stand out as a Web Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior web development solutions."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Associate Mobile App Developer",
+    "category": "IT",
+    "description": "A Associate Mobile App Developer focused on mobile applications using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Swift",
+      "React Native",
+      "UX Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Mobile App Fundamentals",
+      "React Native: Build Apps",
+      "App Deployment"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of mobile applications and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to mobile applications.",
+      "Advanced: Master workflows and certifications that make you stand out as a Mobile App Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior mobile applications solutions."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Junior Mobile App Developer",
+    "category": "IT",
+    "description": "A Junior Mobile App Developer focused on mobile applications using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Swift",
+      "React Native",
+      "UX Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Mobile App Fundamentals",
+      "React Native: Build Apps",
+      "App Deployment"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of mobile applications and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to mobile applications.",
+      "Advanced: Master workflows and certifications that make you stand out as a Mobile App Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior mobile applications solutions."
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Mid Mobile App Developer",
+    "category": "IT",
+    "description": "A Mid Mobile App Developer focused on mobile applications using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Swift",
+      "React Native",
+      "UX Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Mobile App Fundamentals",
+      "React Native: Build Apps",
+      "App Deployment"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of mobile applications and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to mobile applications.",
+      "Advanced: Master workflows and certifications that make you stand out as a Mobile App Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior mobile applications solutions."
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Senior Mobile App Developer",
+    "category": "IT",
+    "description": "A Senior Mobile App Developer focused on mobile applications using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Swift",
+      "React Native",
+      "UX Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Mobile App Fundamentals",
+      "React Native: Build Apps",
+      "App Deployment"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of mobile applications and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to mobile applications.",
+      "Advanced: Master workflows and certifications that make you stand out as a Mobile App Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior mobile applications solutions."
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Lead Mobile App Developer",
+    "category": "IT",
+    "description": "A Lead Mobile App Developer focused on mobile applications using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Swift",
+      "React Native",
+      "UX Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Mobile App Fundamentals",
+      "React Native: Build Apps",
+      "App Deployment"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of mobile applications and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to mobile applications.",
+      "Advanced: Master workflows and certifications that make you stand out as a Mobile App Developer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior mobile applications solutions."
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Associate DevOps Engineer",
+    "category": "IT",
+    "description": "A Associate DevOps Engineer focused on DevOps using strong technical and collaboration skills.",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Cloud Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "DevOps Foundations",
+      "Docker & Kubernetes",
+      "AWS Certified DevOps"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of DevOps and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to DevOps.",
+      "Advanced: Master workflows and certifications that make you stand out as a DevOps Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior DevOps solutions."
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Junior DevOps Engineer",
+    "category": "IT",
+    "description": "A Junior DevOps Engineer focused on DevOps using strong technical and collaboration skills.",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Cloud Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "DevOps Foundations",
+      "Docker & Kubernetes",
+      "AWS Certified DevOps"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of DevOps and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to DevOps.",
+      "Advanced: Master workflows and certifications that make you stand out as a DevOps Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior DevOps solutions."
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Mid DevOps Engineer",
+    "category": "IT",
+    "description": "A Mid DevOps Engineer focused on DevOps using strong technical and collaboration skills.",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Cloud Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "DevOps Foundations",
+      "Docker & Kubernetes",
+      "AWS Certified DevOps"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of DevOps and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to DevOps.",
+      "Advanced: Master workflows and certifications that make you stand out as a DevOps Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior DevOps solutions."
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Senior DevOps Engineer",
+    "category": "IT",
+    "description": "A Senior DevOps Engineer focused on DevOps using strong technical and collaboration skills.",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Cloud Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "DevOps Foundations",
+      "Docker & Kubernetes",
+      "AWS Certified DevOps"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of DevOps and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to DevOps.",
+      "Advanced: Master workflows and certifications that make you stand out as a DevOps Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior DevOps solutions."
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Lead DevOps Engineer",
+    "category": "IT",
+    "description": "A Lead DevOps Engineer focused on DevOps using strong technical and collaboration skills.",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Cloud Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "DevOps Foundations",
+      "Docker & Kubernetes",
+      "AWS Certified DevOps"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of DevOps and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to DevOps.",
+      "Advanced: Master workflows and certifications that make you stand out as a DevOps Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior DevOps solutions."
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Associate Cybersecurity Analyst",
+    "category": "IT",
+    "description": "A Associate Cybersecurity Analyst focused on security using strong technical and collaboration skills.",
+    "skills": [
+      "Network Security",
+      "Risk Assessment",
+      "Penetration Testing",
+      "SIEM",
+      "Python",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cybersecurity Essentials",
+      "Ethical Hacking",
+      "Threat Intelligence"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of security and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to security.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cybersecurity Analyst.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior security solutions."
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Junior Cybersecurity Analyst",
+    "category": "IT",
+    "description": "A Junior Cybersecurity Analyst focused on security using strong technical and collaboration skills.",
+    "skills": [
+      "Network Security",
+      "Risk Assessment",
+      "Penetration Testing",
+      "SIEM",
+      "Python",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cybersecurity Essentials",
+      "Ethical Hacking",
+      "Threat Intelligence"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of security and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to security.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cybersecurity Analyst.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior security solutions."
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Mid Cybersecurity Analyst",
+    "category": "IT",
+    "description": "A Mid Cybersecurity Analyst focused on security using strong technical and collaboration skills.",
+    "skills": [
+      "Network Security",
+      "Risk Assessment",
+      "Penetration Testing",
+      "SIEM",
+      "Python",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cybersecurity Essentials",
+      "Ethical Hacking",
+      "Threat Intelligence"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of security and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to security.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cybersecurity Analyst.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior security solutions."
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Senior Cybersecurity Analyst",
+    "category": "IT",
+    "description": "A Senior Cybersecurity Analyst focused on security using strong technical and collaboration skills.",
+    "skills": [
+      "Network Security",
+      "Risk Assessment",
+      "Penetration Testing",
+      "SIEM",
+      "Python",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cybersecurity Essentials",
+      "Ethical Hacking",
+      "Threat Intelligence"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of security and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to security.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cybersecurity Analyst.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior security solutions."
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Lead Cybersecurity Analyst",
+    "category": "IT",
+    "description": "A Lead Cybersecurity Analyst focused on security using strong technical and collaboration skills.",
+    "skills": [
+      "Network Security",
+      "Risk Assessment",
+      "Penetration Testing",
+      "SIEM",
+      "Python",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cybersecurity Essentials",
+      "Ethical Hacking",
+      "Threat Intelligence"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of security and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to security.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cybersecurity Analyst.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior security solutions."
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Associate Cloud Architect",
+    "category": "IT",
+    "description": "A Associate Cloud Architect focused on cloud computing using strong technical and collaboration skills.",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Cloud Design",
+      "Networking",
+      "Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cloud Architecture",
+      "AWS Solutions Architect",
+      "Azure Administrator"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of cloud computing and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to cloud computing.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cloud Architect.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior cloud computing solutions."
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Junior Cloud Architect",
+    "category": "IT",
+    "description": "A Junior Cloud Architect focused on cloud computing using strong technical and collaboration skills.",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Cloud Design",
+      "Networking",
+      "Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cloud Architecture",
+      "AWS Solutions Architect",
+      "Azure Administrator"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of cloud computing and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to cloud computing.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cloud Architect.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior cloud computing solutions."
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Mid Cloud Architect",
+    "category": "IT",
+    "description": "A Mid Cloud Architect focused on cloud computing using strong technical and collaboration skills.",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Cloud Design",
+      "Networking",
+      "Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cloud Architecture",
+      "AWS Solutions Architect",
+      "Azure Administrator"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of cloud computing and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to cloud computing.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cloud Architect.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior cloud computing solutions."
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Senior Cloud Architect",
+    "category": "IT",
+    "description": "A Senior Cloud Architect focused on cloud computing using strong technical and collaboration skills.",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Cloud Design",
+      "Networking",
+      "Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cloud Architecture",
+      "AWS Solutions Architect",
+      "Azure Administrator"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of cloud computing and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to cloud computing.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cloud Architect.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior cloud computing solutions."
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Lead Cloud Architect",
+    "category": "IT",
+    "description": "A Lead Cloud Architect focused on cloud computing using strong technical and collaboration skills.",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Cloud Design",
+      "Networking",
+      "Infrastructure",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Cloud Architecture",
+      "AWS Solutions Architect",
+      "Azure Administrator"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of cloud computing and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to cloud computing.",
+      "Advanced: Master workflows and certifications that make you stand out as a Cloud Architect.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior cloud computing solutions."
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Associate AI Engineer",
+    "category": "IT",
+    "description": "A Associate AI Engineer focused on AI using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Machine Learning",
+      "NLP",
+      "Deep Learning",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "AI Engineering",
+      "Natural Language Processing",
+      "Deep Learning Specialization"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of AI and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to AI.",
+      "Advanced: Master workflows and certifications that make you stand out as a AI Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior AI solutions."
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Junior AI Engineer",
+    "category": "IT",
+    "description": "A Junior AI Engineer focused on AI using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Machine Learning",
+      "NLP",
+      "Deep Learning",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "AI Engineering",
+      "Natural Language Processing",
+      "Deep Learning Specialization"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of AI and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to AI.",
+      "Advanced: Master workflows and certifications that make you stand out as a AI Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior AI solutions."
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Mid AI Engineer",
+    "category": "IT",
+    "description": "A Mid AI Engineer focused on AI using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Machine Learning",
+      "NLP",
+      "Deep Learning",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "AI Engineering",
+      "Natural Language Processing",
+      "Deep Learning Specialization"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of AI and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to AI.",
+      "Advanced: Master workflows and certifications that make you stand out as a AI Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior AI solutions."
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Senior AI Engineer",
+    "category": "IT",
+    "description": "A Senior AI Engineer focused on AI using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Machine Learning",
+      "NLP",
+      "Deep Learning",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "AI Engineering",
+      "Natural Language Processing",
+      "Deep Learning Specialization"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of AI and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to AI.",
+      "Advanced: Master workflows and certifications that make you stand out as a AI Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior AI solutions."
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Lead AI Engineer",
+    "category": "IT",
+    "description": "A Lead AI Engineer focused on AI using strong technical and collaboration skills.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Machine Learning",
+      "NLP",
+      "Deep Learning",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "AI Engineering",
+      "Natural Language Processing",
+      "Deep Learning Specialization"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of AI and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to AI.",
+      "Advanced: Master workflows and certifications that make you stand out as a AI Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior AI solutions."
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Associate UX Designer",
+    "category": "IT",
+    "description": "A Associate UX Designer focused on user experience using strong technical and collaboration skills.",
+    "skills": [
+      "User Research",
+      "Wireframing",
+      "Figma",
+      "Interaction Design",
+      "Usability Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "UX Design Principles",
+      "UI/UX with Figma",
+      "Design Thinking"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of user experience and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to user experience.",
+      "Advanced: Master workflows and certifications that make you stand out as a UX Designer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior user experience solutions."
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Junior UX Designer",
+    "category": "IT",
+    "description": "A Junior UX Designer focused on user experience using strong technical and collaboration skills.",
+    "skills": [
+      "User Research",
+      "Wireframing",
+      "Figma",
+      "Interaction Design",
+      "Usability Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "UX Design Principles",
+      "UI/UX with Figma",
+      "Design Thinking"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of user experience and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to user experience.",
+      "Advanced: Master workflows and certifications that make you stand out as a UX Designer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior user experience solutions."
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Mid UX Designer",
+    "category": "IT",
+    "description": "A Mid UX Designer focused on user experience using strong technical and collaboration skills.",
+    "skills": [
+      "User Research",
+      "Wireframing",
+      "Figma",
+      "Interaction Design",
+      "Usability Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "UX Design Principles",
+      "UI/UX with Figma",
+      "Design Thinking"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of user experience and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to user experience.",
+      "Advanced: Master workflows and certifications that make you stand out as a UX Designer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior user experience solutions."
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Senior UX Designer",
+    "category": "IT",
+    "description": "A Senior UX Designer focused on user experience using strong technical and collaboration skills.",
+    "skills": [
+      "User Research",
+      "Wireframing",
+      "Figma",
+      "Interaction Design",
+      "Usability Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "UX Design Principles",
+      "UI/UX with Figma",
+      "Design Thinking"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of user experience and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to user experience.",
+      "Advanced: Master workflows and certifications that make you stand out as a UX Designer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior user experience solutions."
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Lead UX Designer",
+    "category": "IT",
+    "description": "A Lead UX Designer focused on user experience using strong technical and collaboration skills.",
+    "skills": [
+      "User Research",
+      "Wireframing",
+      "Figma",
+      "Interaction Design",
+      "Usability Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "UX Design Principles",
+      "UI/UX with Figma",
+      "Design Thinking"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of user experience and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to user experience.",
+      "Advanced: Master workflows and certifications that make you stand out as a UX Designer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior user experience solutions."
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Associate Software Engineer",
+    "category": "IT",
+    "description": "A Associate Software Engineer focused on software engineering using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "C#",
+      "Algorithms",
+      "Data Structures",
+      "System Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Software Engineering Foundations",
+      "Algorithms & Data Structures",
+      "System Architecture"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of software engineering and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to software engineering.",
+      "Advanced: Master workflows and certifications that make you stand out as a Software Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior software engineering solutions."
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Junior Software Engineer",
+    "category": "IT",
+    "description": "A Junior Software Engineer focused on software engineering using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "C#",
+      "Algorithms",
+      "Data Structures",
+      "System Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Software Engineering Foundations",
+      "Algorithms & Data Structures",
+      "System Architecture"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of software engineering and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to software engineering.",
+      "Advanced: Master workflows and certifications that make you stand out as a Software Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior software engineering solutions."
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Mid Software Engineer",
+    "category": "IT",
+    "description": "A Mid Software Engineer focused on software engineering using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "C#",
+      "Algorithms",
+      "Data Structures",
+      "System Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Software Engineering Foundations",
+      "Algorithms & Data Structures",
+      "System Architecture"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of software engineering and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to software engineering.",
+      "Advanced: Master workflows and certifications that make you stand out as a Software Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior software engineering solutions."
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Senior Software Engineer",
+    "category": "IT",
+    "description": "A Senior Software Engineer focused on software engineering using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "C#",
+      "Algorithms",
+      "Data Structures",
+      "System Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Software Engineering Foundations",
+      "Algorithms & Data Structures",
+      "System Architecture"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of software engineering and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to software engineering.",
+      "Advanced: Master workflows and certifications that make you stand out as a Software Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior software engineering solutions."
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Lead Software Engineer",
+    "category": "IT",
+    "description": "A Lead Software Engineer focused on software engineering using strong technical and collaboration skills.",
+    "skills": [
+      "Java",
+      "C#",
+      "Algorithms",
+      "Data Structures",
+      "System Design",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "Software Engineering Foundations",
+      "Algorithms & Data Structures",
+      "System Architecture"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of software engineering and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to software engineering.",
+      "Advanced: Master workflows and certifications that make you stand out as a Software Engineer.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior software engineering solutions."
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Associate QA Tester",
+    "category": "IT",
+    "description": "A Associate QA Tester focused on quality assurance using strong technical and collaboration skills.",
+    "skills": [
+      "Test Automation",
+      "Selenium",
+      "Manual Testing",
+      "Bug Tracking",
+      "Performance Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "QA Testing Essentials",
+      "Automated Testing with Selenium",
+      "Test Planning"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of quality assurance and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to quality assurance.",
+      "Advanced: Master workflows and certifications that make you stand out as a QA Tester.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior quality assurance solutions."
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Junior QA Tester",
+    "category": "IT",
+    "description": "A Junior QA Tester focused on quality assurance using strong technical and collaboration skills.",
+    "skills": [
+      "Test Automation",
+      "Selenium",
+      "Manual Testing",
+      "Bug Tracking",
+      "Performance Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "QA Testing Essentials",
+      "Automated Testing with Selenium",
+      "Test Planning"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of quality assurance and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to quality assurance.",
+      "Advanced: Master workflows and certifications that make you stand out as a QA Tester.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior quality assurance solutions."
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Mid QA Tester",
+    "category": "IT",
+    "description": "A Mid QA Tester focused on quality assurance using strong technical and collaboration skills.",
+    "skills": [
+      "Test Automation",
+      "Selenium",
+      "Manual Testing",
+      "Bug Tracking",
+      "Performance Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "QA Testing Essentials",
+      "Automated Testing with Selenium",
+      "Test Planning"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of quality assurance and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to quality assurance.",
+      "Advanced: Master workflows and certifications that make you stand out as a QA Tester.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior quality assurance solutions."
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Senior QA Tester",
+    "category": "IT",
+    "description": "A Senior QA Tester focused on quality assurance using strong technical and collaboration skills.",
+    "skills": [
+      "Test Automation",
+      "Selenium",
+      "Manual Testing",
+      "Bug Tracking",
+      "Performance Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "QA Testing Essentials",
+      "Automated Testing with Selenium",
+      "Test Planning"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of quality assurance and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to quality assurance.",
+      "Advanced: Master workflows and certifications that make you stand out as a QA Tester.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior quality assurance solutions."
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Lead QA Tester",
+    "category": "IT",
+    "description": "A Lead QA Tester focused on quality assurance using strong technical and collaboration skills.",
+    "skills": [
+      "Test Automation",
+      "Selenium",
+      "Manual Testing",
+      "Bug Tracking",
+      "Performance Testing",
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "courses": [
+      "QA Testing Essentials",
+      "Automated Testing with Selenium",
+      "Test Planning"
+    ],
+    "roadmap": [
+      "Beginner: Learn the fundamentals of quality assurance and build a strong skill foundation.",
+      "Intermediate: Practice core tools and start working on real projects related to quality assurance.",
+      "Advanced: Master workflows and certifications that make you stand out as a QA Tester.",
+      "Expert: Lead initiatives, mentor peers, and build a portfolio of senior quality assurance solutions."
+    ]
+  }
+]
